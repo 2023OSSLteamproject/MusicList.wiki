@@ -1,7 +1,7 @@
 Welcome to the MusicList wiki!
 
 <div align="center">
-<img src=https://user-images.githubusercontent.com/130717706/236789943-10c7f127-5dd8-4198-85c9-cb161101f524.png>
+<img src="https://user-images.githubusercontent.com/130717706/236789943-10c7f127-5dd8-4198-85c9-cb161101f524.png" width="300" height="300">
 </div>
 
 
