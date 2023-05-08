@@ -6,6 +6,7 @@ Welcome to the MusicList wiki!
 
 
 ### 🍉수박뮤직
+0.목차
 
 1.[기본소개](https://github.com/2023OSSLteamproject/MusicList/wiki/%EA%B8%B0%EB%B3%B8%EC%86%8C%EA%B0%9C)
  - 주제
