@@ -7,4 +7,4 @@ Welcome to the MusicList wiki!
  - 기능
  - 팀 소개 
 
-2. 작업 상황
+2. [작업일지](https://github.com/2023OSSLteamproject/MusicList/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
