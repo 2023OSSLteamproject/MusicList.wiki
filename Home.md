@@ -15,4 +15,4 @@ Welcome to the MusicList wiki!
  - 팀 소개 
 
 2. [작업일지](https://github.com/2023OSSLteamproject/MusicList/wiki/%EC%9E%91%EC%97%85-%EC%9D%BC%EC%A7%80)
-3. [CRUD구현 및 결과 ](https://github.com/2023OSSLteamproject/MusicList/wiki/CRUD-%ED%95%A8%EC%88%98%EA%B5%AC%ED%98%84-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)
+3. [CRUD구현 및 결과 ](https://github.com/2023OSSLteamproject/MusicList/wiki/%ED%95%A8%EC%88%98%EA%B5%AC%ED%98%84-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)
